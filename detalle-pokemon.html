@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Metadatos esenciales para el navegador y SEO -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ve los detalles, estadísticas y precio de esta carta coleccionable de Pokémon.">
+
+    <title>Detalle del Pokémon</title>
+
+    <!-- Icono de la página (Favicon) -->
+    <link rel="icon" type="image/png" href="https://github.com/HectorDanielAyarachiFuentes/TIENDA-RAMONCITO-POKEMONS/blob/main/Fotos/umbrella-corporation-120.png?raw=true">
+    
+    <!-- Enlace a su propia hoja de estilos, que se llamará 'detalle-pokemon.css' -->
+    <link rel="stylesheet" href="./css/style-1.css">
+</head>
+<body>
+
+    <!-- El header contiene el título y una navegación clara -->
+    <header>
+        <div class="header-content">
+            <nav>
+                <!-- Un enlace de "volver" visible y accesible es crucial -->
+                <a href="index.html" class="header-back-link">← Volver al Catálogo</a>
+            </nav>
+            <h1>Ficha de Coleccionista</h1>
+        </div>
+    </header>
+
+    <!-- 'main' es el contenedor para el contenido principal que generará JavaScript -->
+    <main>
+        <!-- Un mensaje de carga mejora la experiencia mientras el script trabaja -->
+        <div id="pokemon-details-container" aria-live="polite">
+            <p class="loading-message">Cargando detalles de la carta...</p>
+        </div>
+    </main>
+    
+    <!-- El footer contiene información de copyright -->
+    <footer>
+        <p>© 2023 Pokémon Store</p>
+    </footer>
+
+    <!-- El script se carga al final para no bloquear el renderizado de la página -->
+    <script src="./js/script-detalle-pokemon.js"></script> 
+</body>
+</html>

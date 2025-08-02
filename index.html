@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Metadatos esenciales para el navegador y SEO -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Un catálogo interactivo de cartas coleccionables de Pokémon. Busca, filtra y descubre tus cartas favoritas.">
+    
+    <title>Pokémon Store - Catálogo</title>
+
+    <!-- Icono de la página (Favicon) -->
+    <link rel="icon" type="image/png" href="https://github.com/HectorDanielAyarachiFuentes/TIENDA-RAMONCITO-POKEMONS/blob/main/Fotos/umbrella-corporation-120.png?raw=true">
+    
+    <!-- Enlace a la hoja de estilos principal -->
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <!-- El header contiene el título principal y elementos de navegación globales -->
+    <header>
+        <div class="header-content">
+            <h1>CATÁLOGO DE TARJETAS POKÉMON</h1>
+            <!-- Se convierte el span en un botón para mejor accesibilidad -->
+            <button id="ramoncito" type="button" aria-label="Reproducir o pausar música">
+                🎵
+            </button>
+            <audio id="audio-player" src="Ven-a-Mí.mp3" loop></audio>
+        </div>
+    </header>
+
+    <!-- 'main' es el contenedor para el contenido principal único de esta página -->
+    <main>
+        <section id="search-section" aria-labelledby="search-title">
+            <h2 id="search-title" class="visually-hidden">Búsqueda de Cartas</h2>
+            <div id="searchbar-container">
+                <input type="text" id="searchbar" placeholder="Buscar por nombre..." aria-label="Buscar Pokémon por nombre">
+            </div>
+        </section>
+        
+        <section id="catalog-section" aria-labelledby="catalog-title">
+            <h2 id="catalog-title" class="visually-hidden">Catálogo de Cartas</h2>
+            <div class="pokemon-container" id="pokemon-container">
+                <!-- Las tarjetas de Pokémon se generarán aquí con JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <!-- El footer contiene información de copyright y enlaces secundarios -->
+    <footer>
+        <p>© 2023 Pokémon Store</p>
+    </footer>
+
+    <!-- Los scripts se cargan al final para no bloquear el renderizado de la página -->
+    <script src="./js/script.js"></script>
+
+</body>
+</html>
